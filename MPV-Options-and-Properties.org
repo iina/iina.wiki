@@ -17,6 +17,7 @@ The following options are reserved, which means that you are not supposed to set
 | =vo= |It must be =opengl-cb= to support IINA's normal operation.|
 | =opengl-hwdec-interop= |It should be =auto= if =vo= is set to =opengl-cb=.|
 | =keepaspect= |IINA's window will always keep with video's aspect. This property is =true= in windowed mode and =false= in full screen.|
+| =force-window= |It must be =no=. See [[https://github.com/lhc70000/iina/issues/437][#437]].|
 
 IINA will set them after loading user config (from v0.0.7), so having them in =mpv.conf= or "Extra mpv options" is fine. However, you should make sure your scripts not changing above options during runtime.
 
