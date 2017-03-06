@@ -1,0 +1,11 @@
+** Status
+
+|Language|Progress|
+|English|v0.0.6|
+|Simplified Chinese|v0.0.6|
+|Traditional Chinese|v0.0.6|
+|French|v0.0.5|
+|German|v0.0.5|
+|Italian|v0.0.5|
+|Korean|v0.0.6|
+|Polish|v0.0.6|
