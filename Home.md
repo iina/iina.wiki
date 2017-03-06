@@ -2,6 +2,11 @@ Welcome to the iina wiki!
 
 Topics:
 
-[[MPV Options and Properties]]
+FAQ
+- [[Use youtube-dl with IINA]]
 
-[[Use youtube-dl with IINA]]
+Documentation
+- [[MPV Options and Properties]]
+
+Contribution
+- [[Translation]]
