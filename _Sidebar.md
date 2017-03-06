@@ -2,11 +2,11 @@
 
 ---
 
-FAQ
+**FAQ**
 - [[Use youtube-dl with IINA]]
 
-Documentation
+**Documentation**
 - [[MPV Options and Properties]]
 
-Contribution
+**Contribution**
 - [[Translation]]
