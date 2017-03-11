@@ -3,10 +3,11 @@
 ---
 
 **FAQ**
-- [[Use youtube-dl with IINA]]
+[[Use youtube-dl with IINA]]
 
 **Documentation**
-- [[MPV Options and Properties]]
+[[MPV Options and Properties]]
+[[Audio and Video Filters]]
 
 **Contribution**
-- [[Translation]]
+[[Translation]]
