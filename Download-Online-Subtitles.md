@@ -1,6 +1,6 @@
 IINA supports searching and downloading online subtitles for current playing video.
 
-To start, just choose `Subtitles > Find Online Subtitles` or use shortcut <kbd>⇧</kbd><kbd>⌘</kbd><kbd>D</kbd>.
+To start, just choose `Subtitles > Find Online Subtitles` or use shortcut <kbd>Shift</kbd><kbd>Cmd</kbd><kbd>D</kbd>.
 
 ## Subtitle sources
 
