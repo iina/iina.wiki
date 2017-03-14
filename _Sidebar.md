@@ -1,7 +1,5 @@
 [[Home]]
 
----
-
 **FAQ**
 
 [[Use youtube-dl with IINA]]
@@ -11,6 +9,8 @@
 [[MPV Options and Properties]]
 
 [[Audio and Video Filters]]
+
+[[Download Online Subtitles]]
 
 **Contribution**
 
