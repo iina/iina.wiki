@@ -48,7 +48,7 @@ According to OpenSubtitles API, anonymous user can only download 200 times per I
 
 To get larger download limit, you may login using your existing (VIP) OpenSubtitles account, or [register a new one](https://www.opensubtitles.org/en/newuser). 
 
-To login in IINA, click "Login" in `Preference > Subtitle > Other > OpenSubtitles account`. IINA will prompt your username and password, and will check whether they are valid. If logged in, IINA will save your username and password in **Key Chain**, and the status will become "Logged in as <username>".
+To login in IINA, click "Login" in `Preference > Subtitle > Other > OpenSubtitles account`. IINA will prompt your username and password, and will check whether they are valid. If logged in, IINA will save your username and password into **Key Chain**, and the status will become "Logged in as &lt;username&gt;".
 
 When downloading subtitles, you may see the following dialog:
 
