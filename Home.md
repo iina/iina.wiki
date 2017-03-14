@@ -8,6 +8,7 @@ FAQ
 Documentation
 - [[MPV Options and Properties]]
 - [[Audio and Video Filters]]
+- [[Download Online Subtitles]]
 
 Contribution
 - [[Translation]]
