@@ -11,4 +11,4 @@
 |Korean|v0.0.6|@darkbrow|
 |Polish|v0.0.6|(email)|
 |Russian|v0.0.7|(pending)|
-|Ukraine|v0.0.7|(pending)|
+|Ukrainian|v0.0.7|(pending)|
