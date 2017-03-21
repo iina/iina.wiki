@@ -62,7 +62,7 @@ Go to the main page of IINA on GitHub. GitHub will prompt you to make a Pull Req
 
 Make sure to change the base branch into develop.
 
-## Status
+## Localization Status
 
 |Language|Progress|Translator|
 |---|---|---|
