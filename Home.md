@@ -11,4 +11,5 @@ Documentation
 - [[Download Online Subtitles]]
 
 Contribution
+- [[Build the Project]]
 - [[Translation]]
