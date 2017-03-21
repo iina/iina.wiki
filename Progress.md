@@ -1,4 +1,4 @@
-## Localization Status
+## Localization Progress
 
 |Language|Progress|Translator|
 |---|---|---|
