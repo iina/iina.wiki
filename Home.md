@@ -2,14 +2,14 @@ Welcome to the iina wiki!
 
 Topics:
 
-FAQ
+**FAQ**
 - [[Use youtube-dl with IINA]]
 
-Documentation
+**Documentation**
 - [[MPV Options and Properties]]
 - [[Audio and Video Filters]]
 - [[Download Online Subtitles]]
 
-Contribution
+**Contribution** 
 - [[Build the Project]]
 - [[Translation]]
