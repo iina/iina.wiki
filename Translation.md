@@ -36,6 +36,32 @@ You can copy the IDs (Object ID) and search them in `.xib` files to know where a
 ### 3. Test your translations
 Run the app and see whether everything is displayed properly. Please make sure the preference panel will resize automatically and smoothly for wider content.
 
+## Submit your work
+### 1. Commit your work and push to your branch
+* For git:
+```sh
+git commit -am "<commit message>"
+git push
+```
+If you have not pushed yet to GitHub
+```sh
+git push --set-upstream origin <branch_name>
+```
+* For GitHub Desktop:
+
+Press `Uncommitted Change` tab, edit your summary and description (optional). Then commit to your branch.
+
+![publish](http://i.imgur.com/j8FSxG7.png)
+Use `Publish` button to push your work to GitHub.
+
+### 2. Submit a new pull request for IINA
+
+Go to the main page of IINA on GitHub. GitHub will prompt you to make a Pull Request using your most recent branch. Press `Compare and pull request`.
+
+![pull request](http://i.imgur.com/ByJJc2j.png)
+
+Make sure to change the base branch into develop.
+
 ## Status
 
 |Language|Progress|Translator|
