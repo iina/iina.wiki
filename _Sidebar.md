@@ -17,3 +17,5 @@
 [[Build the Project]]
 
 [[Translation]]
+
+- [[Translation Progress]]
