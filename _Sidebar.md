@@ -18,4 +18,4 @@
 
 [[Translation]]
 
-- [[Translation Progress]]
+- [[Progress]]
