@@ -9,6 +9,6 @@
 |German|v0.0.7|@shilch|
 |Italian|v0.0.5|@cgand|
 |Korean|v0.0.6|@darkbrow|
-|Polish|v0.0.6|Patryk <patalesta@mail.com>|
+|Polish|v0.0.6|Patryk|
 |Russian|v0.0.7|(pending)|
 |Ukrainian|v0.0.7|(pending)|
