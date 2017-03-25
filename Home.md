@@ -11,3 +11,4 @@ Welcome to the iina wiki!
 **Contribution** 
 - [[Build the Project]]
 - [[Translation]]
+- [[Translation Status]]
