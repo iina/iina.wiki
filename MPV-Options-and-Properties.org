@@ -31,7 +31,9 @@ Almost all window related options are not working in 0.0.7, since IINA uses it's
 
 |Option|Reason|
 | =fullscreen=, =fs= |IINA bridged it with the real window's full screen status.|
+| =ontop= |Same as above.|
 | =keep-open= |It's connected to =Preference > Behavior > Keep window open when playback finished=.|
+| =geometry= |IINA interprets the format string by itself (so there might be inconsistent behaviors with mpv). Only works when opening a new window.|
 
 *In plan*
 
@@ -39,8 +41,6 @@ The following options will be supported later.
 
 |Option|Reason|
 | =title= |Will implement the same connection as =fullscreen=.|
-| =ontop= |See above.|
-| =geometry= |See above.|
 | =autofit= |See above.|
 | =window-scale= |See above.|
 
