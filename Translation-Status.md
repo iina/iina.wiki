@@ -6,7 +6,7 @@
 |Simplified Chinese|v0.0.8|@lhc70000||
 |Traditional Chinese|v0.0.6|@LEOYoon-Tsaw||
 |French|v0.0.7|@Solaarmoon @superzazu @metacosm||
-|German|v0.0.8 (?)|@shilch, @ shorshe |Y|
+|German|v0.0.8 (?)|@shilch, @shorshe ||
 |Italian|v0.0.7|@cgand||
 |Japanese|v0.0.8|@matsune||
 |Korean|v0.0.7|@darkbrow||
