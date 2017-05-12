@@ -1,3 +1,9 @@
+Other languages
+
+[[中文|中文主页]]
+
+---
+
 Welcome to the iina wiki!
 
 **FAQ**
