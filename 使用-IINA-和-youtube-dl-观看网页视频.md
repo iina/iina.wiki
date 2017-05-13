@@ -51,7 +51,7 @@ which youtube-dl
 /usr/local/bin/
 ```
 
-IINA 仅仅会**在运行时将此路径加入 `PATH`**来使 mpv 的 `ytdl-hook` 搜索到可执行文件，并不会对此路径做任何检查。
+IINA 仅仅会**在运行时将此路径加入`PATH`** 来使 mpv 的 `ytdl-hook` 搜索到可执行文件，并不会对此路径做任何检查。
 
 #### 能否下载视频？
 
