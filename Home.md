@@ -6,15 +6,19 @@ Other languages
 
 Welcome to the iina wiki!
 
-**FAQ**
+**Manual**
+- [[Feature List]]
+- [[Manage Key Bindings]]
+- [[Playlist]]
 - [[Use youtube-dl with IINA]]
 - [[Download Online Subtitles]]
 
 **Documentation**
 - [[MPV Options and Properties]]
+- [[Key Bindings and input.conf]]
 - [[Audio and Video Filters]]
 
-**Contribution** 
+**Contributing** 
 - [[Build the Project]]
 - [[Translation]]
 - [[Translation Status]]
