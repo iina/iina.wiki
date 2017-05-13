@@ -60,7 +60,7 @@ IINA (mpv) 不支持下载。请参考 youtube-dl 的文档，使用它在命令
 
 ## 为 youtube-dl 设置参数
 
-你可以在 `Preference > Network > Youtube-dl` 中为 youtube-dl 设置参数。参数会被传递到 mpv 的 `ytdl-raw-options` 选项，所以请自行处理参数中的 [空格和特殊字符](https://mpv.io/manual/stable/#escaping-spaces-and-other-special-characters)。
+你可以在 `偏好设置 > 网络 > youtube-dl` 中为 youtube-dl 设置参数。参数会被传递到 mpv 的 `ytdl-raw-options` 选项，所以请自行处理参数中的 [空格和特殊字符](https://mpv.io/manual/stable/#escaping-spaces-and-other-special-characters)。
 
 #### 设置代理
 
