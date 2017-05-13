@@ -8,11 +8,11 @@ Welcome to the iina wiki!
 
 **FAQ**
 - [[Use youtube-dl with IINA]]
+- [[Download Online Subtitles]]
 
 **Documentation**
 - [[MPV Options and Properties]]
 - [[Audio and Video Filters]]
-- [[Download Online Subtitles]]
 
 **Contribution** 
 - [[Build the Project]]
