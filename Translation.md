@@ -44,15 +44,23 @@ Then press `Finish` directly. Xcode will create a localized copy for each locali
 
 ![add translations](http://i.imgur.com/FxRSgg9.jpg)
 
-_XIB files_
+- _XIB files_
 
-There should be several `.strings` files under each `.xib` file. Choose the one in your language and change English expressions in the file into your language.
+  There should be several `.strings` files under each `.xib` file. Choose the one in your language and change English expressions in the file into your language.
 
-You can copy an Object ID, e.g. `eCe-SS-Wlj` and search it in `.xib` files using <kbd>⌘+F</kbd> to find the actual object in UI.
+  You can copy an Object ID, e.g. `eCe-SS-Wlj` and search it in `.xib` files using <kbd>⌘+F</kbd> to find the actual object in UI.
 
-_Strings files_
+- _Strings files_
 
-All `.string` files should also be translated. Please refer to the English(Base) version.
+  All `.strings` files should also be translated. Please refer to the English(Base) version.
+
+  Please take extra care for format strings like "%@" and "%d". **IINA will crash on incorrect format strings**.
+
+- _Contribution.rtf_
+
+  This file will be displayed in About window. It's up to you to translate the GPLv3 statement, but please also keep the English one as it's the only official version.
+
+Please add your Email or github account name in your `Contribution.rtf` too.
 
 #### 3. Check your translation (Advanced)
 
