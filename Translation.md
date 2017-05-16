@@ -1,12 +1,19 @@
 ---
 
-- [Get Ready to Translate](#Get-Ready-to-Translate)
-- [Add Translations](#Add-Translations)
-- [Submit your work](#Submit-your-work)
+- [Get Ready to Translate](#get-ready-to-translate)
+- [Add Translations](#add-translations)
+  - [1. Add a new localization](#1-add-a-new-localization)
+  - [2. Translate files](#2-translate-files)
+  - [3. Check Your Translation Automatically (Advanced)](#3-check-your-translation-automatically-advanced)
+  - [4. Test your translations (Advanced)](#4-test-your-translations-advanced)
+- [Submit Your Work](#submit-your-work)
+- [Update Translations](#update-translations)
+  - [1. Check for newly added keys](#1-check-for-newly-added-keys)
+  - [2. Translate added keys](#2-translate-added-keys)
 
 ---
 
-If you want to contribute and localize this project in your language, please follow the instructions below.
+First of all, thank you for being interested in IINA! If you want to contribute and localize this project in your language, please follow the instructions below.
 
 ## Get Ready to Translate
 
@@ -40,7 +47,7 @@ Please refer to [[Build the Project]] and get ready to build the app.
 
 Then press `Finish` directly. Xcode will create a localized copy for each localizable file in the project. If you see a disclosure triangle (▶︎) next to a file in the navigation panel, then it is localizable, and you can check localized versions by clicking it. **Typically, `xib`, `strings` and `Contribution.rtf` files are needed to be localized**.
 
-#### 2. Add translations
+#### 2. Translate files
 
 ![add translations](http://i.imgur.com/FxRSgg9.jpg)
 
@@ -62,7 +69,7 @@ Then press `Finish` directly. Xcode will create a localized copy for each locali
 
 Please add your Email or github account name in your `Contribution.rtf` too.
 
-#### 3. Check your translation (Advanced)
+#### 3. Check your translation Automatically (Advanced)
 
 IINA includes a script to check whether you missed anything, or probably made any mistake. If you want to utilize it, please firstly [add your language in the script](https://github.com/lhc70000/iina/blob/develop/other/check_translation.swift#L45), and then under project **root folder**, run
 
@@ -102,4 +109,26 @@ Go to the main page of IINA on GitHub. GitHub will prompt you to make a Pull Req
 
 ![pull request](http://i.imgur.com/ByJJc2j.png)
 
-Make sure to change the base branch into develop.
+~~Make sure to change the base branch into develop.~~<sup>Now the base branch is already develop.</sup>
+
+## Update Translations
+
+As IINA is updated frequently, please better stay connected and update your translation promptly.
+
+When IINA needs new translation from you, I (@lhc70000) will mention you in github or the _Slack group_. If I can't receive your response in several days, IINA will release a next version with missing translations 😰. Please check the [[Translation Status]] page for progresses, and feel free to update obsolete translations.
+
+#### 1. Check for newly added keys
+
+Sadly, Xcode is unable to update an existing `strings` file. So you must update the file manually. For big changes, please consider recreating translation file or using other tools.
+
+Usually, I'll provide you newly added keys, but you're recommended to [check missing keys](#3-check-your-translation-automatically-advanced) by yourself.
+
+#### 2. Translate added keys
+
+For `xib` files, please just append lines in the `strings` file in the same format. E.g. for key `eCe-SS-Wlj`, your should add
+```
+eCe-SS-Wlj.title = "Your translation";
+```
+
+Please also search this ID in xib file to find the actual UI component.
+
