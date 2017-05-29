@@ -5,6 +5,9 @@
   - [Creating or duplicating configurations](#creating-or-duplicating-configurations)
   - [Editing the configuration file](#editing-the-configuration-file)
 - [Key Bindings](#key-bindings)
+  - [Basics](#basics)
+  - [Using the GUI](#using-the-gui)
+  - [Editing raw values](#editing-raw-values)
 
 ---
 
