@@ -17,7 +17,7 @@ IINA provides convenient GUI based on mpv's `input.conf` system. Please refer to
 
 ## Configurations
 
-IINA supports multiple key binding configurations, each of which can contain a set of key bindings. You can choose the **active** configuration from the menu (①). Start from v0.0.8, you can switch between configurations without restarting IINA.
+IINA supports multiple key binding configurations, each of which contains a set of key bindings. You can choose the **active** configuration from the menu (①). Start from v0.0.8, you can switch between configurations without restarting IINA.
 
 Each configuration is associated with a `.conf` file in mpv's `input.conf` format, which will be created and updated by IINA automatically.
 
