@@ -3,6 +3,7 @@
 |Language|Progress|Translator|Need help|
 |---|---|---|---|
 |English (base)|v0.0.10|@lhc70000||
+|Arabic|(wip)|||
 |Simplified Chinese|v0.0.10|@lhc70000||
 |Traditional Chinese|v0.0.10|@LEOYoon-Tsaw||
 |French|v0.0.7|@Solaarmoon @superzazu @metacosm|Yes|
