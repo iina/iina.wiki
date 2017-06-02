@@ -13,5 +13,5 @@
 |Korean|v0.0.10|@darkbrow||
 |Polish|v0.0.7|Patryk||
 |Russian|v0.0.10|@euf, @imKota||
-|Turkish|v0.0.9|@eminhaqi||
+|Turkish|v0.0.10<sup>-</sup>|@eminhaqi||
 |Ukrainian||(pending)|Yes|
