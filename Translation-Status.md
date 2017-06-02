@@ -5,11 +5,11 @@
 |English (base)|v0.0.10|@lhc70000||
 |Simplified Chinese|v0.0.10|@lhc70000||
 |Traditional Chinese|v0.0.10|@LEOYoon-Tsaw||
-|French|v0.0.7|@Solaarmoon @superzazu @metacosm||
-|German|v0.0.8 (partial)|@shilch, @shorshe||
+|French|v0.0.7|@Solaarmoon @superzazu @metacosm|Yes|
+|German|v0.0.8 (partial)|@shilch, @shorshe|Yes|
 |Italian|v0.0.10|@cgand||
 |Japanese|v0.0.8|@matsune||
 |Korean|v0.0.10|@darkbrow||
 |Polish|v0.0.7|Patryk||
 |Russian|v0.0.10|@euf, @imKota||
-|Ukrainian||(pending)||
+|Ukrainian||(pending)|Yes|
