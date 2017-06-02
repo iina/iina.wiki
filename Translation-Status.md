@@ -9,7 +9,7 @@
 |German|v0.0.8 (partial)|@shilch, @shorshe||
 |Italian|v0.0.10|@cgand||
 |Japanese|v0.0.8|@matsune||
-|Korean|v0.0.8|@darkbrow||
+|Korean|v0.0.10|@darkbrow||
 |Polish|v0.0.7|Patryk||
 |Russian|v0.0.10|@euf, @imKota||
 |Ukrainian||(pending)||
