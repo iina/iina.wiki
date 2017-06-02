@@ -7,7 +7,7 @@
 |Traditional Chinese|v0.0.6|@LEOYoon-Tsaw||
 |French|v0.0.7|@Solaarmoon @superzazu @metacosm||
 |German|v0.0.8 (partial)|@shilch, @shorshe||
-|Italian|v0.0.8|@cgand||
+|Italian|v0.0.10|@cgand||
 |Japanese|v0.0.8|@matsune||
 |Korean|v0.0.8|@darkbrow||
 |Polish|v0.0.7|Patryk||
