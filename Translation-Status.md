@@ -6,8 +6,8 @@
 |Arabic|(wip)|||
 |Simplified Chinese|v0.0.10|@lhc70000||
 |Traditional Chinese|v0.0.10|@LEOYoon-Tsaw||
-|French|v0.0.7|@Solaarmoon @superzazu @metacosm|Yes|
-|German|v0.0.8|@shilch, @shorshe|Yes|
+|French|v0.0.10<sup>-</sup>|@Solaarmoon @superzazu @metacosm|Yes|
+|German|v0.0.10<sup>-</sup>|@shilch, @shorshe||
 |Italian|v0.0.10|@cgand||
 |Japanese|v0.0.10 (partial)|@matsune||
 |Korean|v0.0.10|@darkbrow||
