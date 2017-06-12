@@ -1,3 +1,5 @@
+[[English|Feature List]] · [[简体中文|功能列表]]
+
 **This is an unfinished list. It aims to allow users finding a feature simply by <kbd>⌘F</kbd> in this page. Each entry should be in the following format:**
 
 ```
