@@ -3,7 +3,7 @@
 |Language|Progress|Translator|Need help|
 |---|---|---|---|
 |English (base)|v0.0.10|@lhc70000||
-|Arabic|(wip)|||
+|Arabic|(WIP)|||
 |Simplified Chinese|v0.0.10|@lhc70000||
 |Traditional Chinese|v0.0.10|@LEOYoon-Tsaw||
 |French|v0.0.10|@Solaarmoon @superzazu @metacosm||
@@ -14,5 +14,5 @@
 |Polish|v0.0.7|Patryk||
 |Russian|v0.0.10|@euf, @imKota||
 |Turkish|v0.0.10<sup>-</sup>|@eminhaqi||
-|Spanish||@Aikyuichi||
+|Spanish|(WIP)|@Aikyuichi||
 |Ukrainian||(pending)|Yes|
