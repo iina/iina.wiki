@@ -14,4 +14,5 @@
 |Polish|v0.0.7|Patryk||
 |Russian|v0.0.10|@euf, @imKota||
 |Turkish|v0.0.10<sup>-</sup>|@eminhaqi||
+|Spanish||@Aikyuichi||
 |Ukrainian||(pending)|Yes|
