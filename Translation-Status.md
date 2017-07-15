@@ -10,7 +10,7 @@
 |German|v0.0.10<sup>-</sup>|@shilch, @shorshe||
 |Italian|v0.0.12|@cgand||
 |Japanese|v0.0.10 (partial)|@matsune||
-|Korean|v0.0.10|@darkbrow||
+|Korean|v0.0.12|@darkbrow||
 |Polish|v0.0.7|Patryk||
 |Russian|v0.0.10|@euf, @imKota||
 |Turkish|v0.0.10<sup>-</sup>|@eminhaqi||
