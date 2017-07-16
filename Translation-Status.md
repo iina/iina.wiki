@@ -6,7 +6,7 @@
 |Arabic|(WIP)|||
 |Simplified Chinese|v0.0.12|@lhc70000||
 |Traditional Chinese|v0.0.10|@LEOYoon-Tsaw||
-|French|v0.0.10|@Solaarmoon @superzazu @metacosm||
+|French|v0.0.12|@Solaarmoon @superzazu @metacosm||
 |German|v0.0.10<sup>-</sup>|@shilch, @shorshe||
 |Italian|v0.0.12|@cgand||
 |Japanese|v0.0.10 (partial)|@matsune||
