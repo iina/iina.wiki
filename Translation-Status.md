@@ -15,4 +15,4 @@
 |Russian|v0.0.12|@euf, @imKota||
 |Turkish|v0.0.10<sup>-</sup>|@eminhaqi||
 |Spanish|v0.0.12|@Aikyuichi||
-|Ukrainian||(pending)|Yes|
+|Ukrainian|v0.0.12|@sevenfourk||
