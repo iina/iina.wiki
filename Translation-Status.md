@@ -5,7 +5,7 @@
 |English (base)|v0.0.12|@lhc70000||
 |Arabic|(WIP)|||
 |Simplified Chinese|v0.0.12|@lhc70000||
-|Traditional Chinese|v0.0.10|@LEOYoon-Tsaw||
+|Traditional Chinese|v0.0.12|@LEOYoon-Tsaw||
 |French|v0.0.12|@Solaarmoon @superzazu @metacosm||
 |German|v0.0.12|@shilch, @shorshe||
 |Italian|v0.0.12|@cgand||
