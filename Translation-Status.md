@@ -9,10 +9,10 @@
 |French|v0.0.12|@Solaarmoon @superzazu @metacosm||
 |German|v0.0.12|@shilch, @shorshe||
 |Italian|v0.0.12|@cgand||
-|Japanese|v0.0.10 (partial)|@matsune||
+|Japanese|v0.0.10 (partial)|@matsune|Yes|
 |Korean|v0.0.12|@darkbrow||
-|Polish|v0.0.7|Patryk||
+|Polish|v0.0.12|Patryk||
 |Russian|v0.0.12|@euf, @imKota||
-|Turkish|v0.0.10<sup>-</sup>|@eminhaqi||
 |Spanish|v0.0.12|@Aikyuichi||
+|Turkish|v0.0.10<sup>-</sup>|@eminhaqi|Yes|
 |Ukrainian|v0.0.12|@sevenfourk||
