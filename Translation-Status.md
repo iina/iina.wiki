@@ -9,7 +9,7 @@
 |French|v0.0.12|@Solaarmoon @superzazu @metacosm||
 |German|v0.0.12|@shilch, @shorshe||
 |Italian|v0.0.12|@cgand||
-|Japanese|v0.0.10 (partial)|@matsune|Yes|
+|Japanese|v0.0.10<sup>-</sup>|@matsune|Yes|
 |Korean|v0.0.12|@darkbrow||
 |Polish|v0.0.12|Patryk||
 |Russian|v0.0.12|@euf, @imKota||
