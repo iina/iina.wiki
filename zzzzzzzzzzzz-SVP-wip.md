@@ -1,4 +1,4 @@
-## Current status in SVP support
+## Current status on SVP support
 
 SVP needs mpv with VapourSynth support, which in turn requires python3. However we haven't come up with a way to include a complete python runtime into IINA, so in order to use SVP, you would need to build mpv and use it instead of the one provided in application bundle.
 
@@ -20,7 +20,7 @@ Install command line developer tools by typing the following command in Terminal
 
 Select "Install" in the installation popup.
 
-![]()
+![screen shot 2017-08-03 at 15 41 41](https://user-images.githubusercontent.com/861659/28937039-864eb400-78c4-11e7-84b7-f90bdbed77e7.png)
 
 Install homebrew by running the following line in terminal and follow the instructions:
 
@@ -37,22 +37,22 @@ You would see a line like `🍺  /usr/local/Cellar/mpv/0.26.0: 27 files, 6.6MB, 
 
 To use the mpv we just built, we need to remove the one that comes with IINA. Right click IINA in finder and select "Show Package Contents":
 
-![]()
+![screen shot 2017-08-04 at 2 56 01](https://user-images.githubusercontent.com/861659/28937057-9a6a3090-78c4-11e7-939c-371344156420.png)
 
 Then remove three files starting with `libmpv` in `Contents/Frameworks/` directory.
 
-![]()
+![screen shot 2017-08-04 at 2 58 49](https://user-images.githubusercontent.com/861659/28937060-9c119230-78c4-11e7-8e43-6fdcf9fc1c88.png)
 
 Now IINA will use the libmpv with VapourSynth support.
 
 To use SVP in IINA, we need to add a MPV option. Custom MPV option is under Advanced tab in IINA's preferences.  
 Add an option named `input-ipc-server` with value `/tmp/mpvsocket`.
 
-!()[]
+![screen shot 2017-08-04 at 3 04 23](https://user-images.githubusercontent.com/861659/28937067-a4b72a80-78c4-11e7-930f-6105191f0b2f.png)
 
 Then restart MPV to make the option take effect.
 
-If everything has been done correctly, when playing videos you could see SVP's OSD indicating it is working. You can also check it by using SVP's performance monitor. It should like this when playing video:
+If everything has been done correctly, when playing videos you could see SVP's OSD indicating it is working. You can also check it by using SVP's performance monitor. It should look like this when playing video:
 
-!()[]
+![screen shot 2017-08-04 at 2 04 17](https://user-images.githubusercontent.com/861659/28937071-a898c276-78c4-11e7-87fe-81303995a3b6.png)
 
