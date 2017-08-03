@@ -35,21 +35,21 @@ Homebrew 会自动下载所有需要的软件完成编译和安装，请耐心�
 
 我们需要删除 IINA 自带的 libmpv 以使用刚刚编译好的版本。在 Finder 中右键点击 IINA，选择“显示包内容”：
 
-![screen shot 2017-08-04 at 2 56 01](https://user-images.githubusercontent.com/861659/28937057-9a6a3090-78c4-11e7-939c-371344156420.png)
+[[https://user-images.githubusercontent.com/861659/28940885-1f746998-78d1-11e7-8e1d-513f77148fa6.png]]
 
 之后在 <code>Contents/Frameworks/</code> 文件夹下删除 <code>libmpv</code> 开头的三个文件：
 
-[[https://user-images.githubusercontent.com/861659/28937060-9c119230-78c4-11e7-8e43-6fdcf9fc1c88.png]]
+[[https://user-images.githubusercontent.com/861659/28940889-2592be38-78d1-11e7-837a-7f2fc000185b.png]]
 
 这样 IINA 即会默认使用系统中已安装的带 VapourSynth 支持的 libmpv。
 
 我们需要添加额外 MPV 选项才能在 IINA 中使用 SVP。添加额外 MPV 选项的设置位于 IINA 偏好设置的“高级”标签中。<br>
 添加名为 <code>input-ipc-server</code> 的选项，并设置其值为 <code>/tmp/mpvsocket</code>。
 
-![screen shot 2017-08-04 at 3 04 23](https://user-images.githubusercontent.com/861659/28937067-a4b72a80-78c4-11e7-930f-6105191f0b2f.png)
+[[https://user-images.githubusercontent.com/861659/28940967-661943d2-78d1-11e7-86f2-b9b54224e018.png]]
 
 之后重新启动 IINA 以使配置生效。
 
 如果一切正常，再次播放视频时将会出现 SVP 的 OSD，代表 SVP 已经在正常工作。也可以在 SVP 控制面板的性能监视器中查看 SVP 的工作状态。在播放视频时，效果应该类似这样：
 
-![screen shot 2017-08-04 at 2 04 17](https://user-images.githubusercontent.com/861659/28937071-a898c276-78c4-11e7-87fe-81303995a3b6.png)
+[[https://user-images.githubusercontent.com/861659/28940903-32112172-78d1-11e7-9524-2d0c772ddaa2.png]]
