@@ -16,7 +16,7 @@ SVP needs mpv with VapourSynth support, which in turn requires python3. However 
 ## Long Instruction (detailed)
 Install command line developer tools by typing the following command in Terminal.app: 
 
-`xcode-select --install`
+```xcode-select --install```
 
 Select "Install" in the installation popup.
 
@@ -24,13 +24,13 @@ Select "Install" in the installation popup.
 
 Install homebrew by running the following line in terminal and follow the instructions:
 
-`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+```/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
 
 During the install, you will be asked for the password of current user. Authenticate to continue. _Note that there are no `*` being echoed when you type the password._
 
 Build and install mpv with the following command:
 
-`brew install mpv --with-uchardet --with-libbluray --with-vapoursynth`
+```brew install mpv --with-uchardet --with-libbluray --with-vapoursynth```
 
 Homebrew will automatically install any software needed. Wait for it to finish.  
 You would see a line like `🍺  /usr/local/Cellar/mpv/0.26.0: 27 files, 6.6MB, built in 4 minutes 54 seconds` if the installation is successful.
