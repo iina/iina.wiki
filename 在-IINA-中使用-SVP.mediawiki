@@ -1,0 +1,55 @@
+== IINA 对 SVP 的支持 ==
+
+在 mpv 中使用 SVP 需要在 mpv 中编译进 VapourSynth 支持，而 VapourSynth 需要 Python 3 作为运行库。然而，在应用中包含一整个 Python 运行库并不好办到，因此现在发布的 IINA 版本中均不包括 VapourSynth 以及 SVP 支持。目前要使用 SVP 的话，用户需要自行编译带 VapourSynth 支持的 mpv。
+
+== 简明教程（面向有一定基础的用户） ==
+
+# 安装命令行开发者工具。
+# 安装 Homebrew。
+# 使用 Homebrew 安装 mpv，并带上以下参数：<code>--with-uchardet --with-libbluray --with-vapoursynth</code>。
+# 删除 <code>IINA.app/Frameworks</code> 下的 mpv 运行库（<code>libmpv*.dylib</code>）。
+# （SVP 开发者推荐配置）在 SVP 设置中，将 <code>main->setup->mpv</code> 的值改为 <code>/tmp/mpvsocket;/tmp/iinasocket</code>。
+# 在 IINA 中添加 MPV 选项：<code>input-ipc-server=/tmp/iinasocket</code>。
+
+== 详细教程 ==
+首先安装命令行开发者工具，在终端（Terminal.app）中执行命令
+
+<pre>xcode-select --install</pre>
+
+之后在弹出的窗口中点击“Install”。
+
+[[https://user-images.githubusercontent.com/861659/28937039-864eb400-78c4-11e7-84b7-f90bdbed77e7.png]]
+
+安装完成后，在终端中执行以下命令
+
+<pre>/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"</pre>
+
+以安装 Homebrew。安装过程中，需要输入当前用户的密码以完成权限设置等安装步骤。注意在输入密码时，终端中并不会回显星号，只要继续输入密码并回车即可。
+
+完成之后，执行以下命令编译并安装 mpv：
+
+<pre>brew install mpv --with-uchardet --with-libbluray --with-vapoursynth</pre>
+
+Homebrew 会自动下载所有需要的软件完成编译和安装，请耐心等待完成。如果速度过慢，请考虑科学上网等方式。<br>
+出现类似 <code>🍺  /usr/local/Cellar/mpv/0.26.0: 27 files, 6.6MB, built in 4 minutes 54 seconds</code> 即代表安装成功完成。
+
+我们需要删除 IINA 自带的 libmpv 以使用刚刚编译好的版本。在 Finder 中右键点击 IINA，选择“显示包内容”：
+
+![screen shot 2017-08-04 at 2 56 01](https://user-images.githubusercontent.com/861659/28937057-9a6a3090-78c4-11e7-939c-371344156420.png)
+
+之后在 <code>Contents/Frameworks/</code> 文件夹下删除 <code>libmpv</code> 开头的三个文件：
+
+[[https://user-images.githubusercontent.com/861659/28937060-9c119230-78c4-11e7-8e43-6fdcf9fc1c88.png]]
+
+这样 IINA 即会默认使用系统中已安装的带 VapourSynth 支持的 libmpv。
+
+我们需要添加额外 MPV 选项才能在 IINA 中使用 SVP。添加额外 MPV 选项的设置位于 IINA 偏好设置的“高级”标签中。<br>
+添加名为 <code>input-ipc-server</code> 的选项，并设置其值为 <code>/tmp/mpvsocket</code>。
+
+![screen shot 2017-08-04 at 3 04 23](https://user-images.githubusercontent.com/861659/28937067-a4b72a80-78c4-11e7-930f-6105191f0b2f.png)
+
+之后重新启动 IINA 以使配置生效。
+
+如果一切正常，再次播放视频时将会出现 SVP 的 OSD，代表 SVP 已经在正常工作。也可以在 SVP 控制面板的性能监视器中查看 SVP 的工作状态。在播放视频时，效果应该类似这样：
+
+![screen shot 2017-08-04 at 2 04 17](https://user-images.githubusercontent.com/861659/28937071-a898c276-78c4-11e7-87fe-81303995a3b6.png)
