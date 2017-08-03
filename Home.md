@@ -12,7 +12,7 @@ Welcome to the iina wiki!
 - [[Playlist]]
 - [[Use youtube-dl with IINA]]
 - [[Download Online Subtitles]]
-- [[https://github.com/lhc70000/iina/wiki/Use-SVP-with-IINA]]
+- [[Use SVP with IINA]]
 
 **Documentation**
 - [[MPV Options and Properties]]
