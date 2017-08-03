@@ -50,7 +50,7 @@ Add an option named `input-ipc-server` with value `/tmp/mpvsocket`.
 
 ![screen shot 2017-08-04 at 3 04 23](https://user-images.githubusercontent.com/861659/28937067-a4b72a80-78c4-11e7-930f-6105191f0b2f.png)
 
-Then restart MPV to make the option take effect.
+Then restart IINA to make the option take effect.
 
 If everything has been done correctly, when playing videos you could see SVP's OSD indicating it is working. You can also check it by using SVP's performance monitor. It should look like this when playing video:
 
