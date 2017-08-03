@@ -1,8 +1,8 @@
 ## Current status in SVP support
 
-SVP needs mpv with VapourSynth support, which in turn requires python3. However we haven't come up with a way to include a complete python runtime into IINA, so in order to use SVP you would need to build mpv and use it instead of the one provided in application bundle.
+SVP needs mpv with VapourSynth support, which in turn requires python3. However we haven't come up with a way to include a complete python runtime into IINA, so in order to use SVP, you would need to build mpv and use it instead of the one provided in application bundle.
 
-## Short Instructions (for people who are familiar with those operations)
+## Short Instruction (for people who are familiar with those operations)
 
 1. Install CLT.
 2. Install Homebrew.
@@ -13,17 +13,46 @@ SVP needs mpv with VapourSynth support, which in turn requires python3. However 
 7. ???
 8. Profit!
 
-## Long Instructions (detailed)
-Install command line developer tools by : 
+## Long Instruction (detailed)
+Install command line developer tools by typing the following command in Terminal.app: 
 
 `xcode-select --install`
 
-install brew
+Select "Install" in the installation popup.
+
+![]()
+
+Install homebrew by running the following line in terminal and follow the instructions:
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-pwd
+During the install, you will be asked for the password of current user. Authenticate to continue. _Note that there are no `*` being echoed when you type the password._
 
-`brew install mpv --with-youtube-dl --with-uchardet --with-libbluray --with-vapoursynth`
+Build and install mpv with the following command:
 
-delete libmpv* in Framework/
+`brew install mpv --with-uchardet --with-libbluray --with-vapoursynth`
+
+Homebrew will automatically install any software needed. Wait for it to finish.  
+You would see a line like `🍺  /usr/local/Cellar/mpv/0.26.0: 27 files, 6.6MB, built in 4 minutes 54 seconds` if the installation is successful.
+
+To use the mpv we just built, we need to remove the one that comes with IINA. Right click IINA in finder and select "Show Package Contents":
+
+![]()
+
+Then remove three files starting with `libmpv` in `Contents/Frameworks/` directory.
+
+![]()
+
+Now IINA will use the libmpv with VapourSynth support.
+
+To use SVP in IINA, we need to add a MPV option. Custom MPV option is under Advanced tab in IINA's preferences.  
+Add an option named `input-ipc-server` with value `/tmp/mpvsocket`.
+
+!()[]
+
+Then restart MPV to make the option take effect.
+
+If everything has been done correctly, when playing videos you could see SVP's OSD indicating it is working. You can also check it by using SVP's performance monitor. It should like this when playing video:
+
+!()[]
+
