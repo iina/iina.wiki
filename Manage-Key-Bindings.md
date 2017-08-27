@@ -2,6 +2,10 @@ Synonyms: Keybindings
 
 ---
 
+[简体中文](https://github.com/lhc70000/iina/wiki/管理快捷键)
+
+---
+
 - [Configurations](#configurations)
   - [Default configurations](#default-configurations)
   - [Creating or duplicating configurations](#creating-or-duplicating-configurations)
