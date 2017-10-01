@@ -119,7 +119,7 @@ When IINA needs new translation from you, I (@lhc70000) will mention you in gith
 
 #### 1. Check for newly added keys
 
-Sadly, Xcode is unable to update an existing `strings` file. So you must update the file manually. For big changes, please consider recreating translation file or using other tools.
+Sadly, Xcode is unable to update an existing `strings` file, so you must update the file manually. For big changes, please consider recreating the translation file or using other tools.
 
 Usually, I'll provide you newly added keys, but you're recommended to [check missing keys](#3-check-your-translation-automatically-advanced) by yourself.
 
@@ -130,5 +130,5 @@ For `xib` files, please just append lines in the `strings` file in the same form
 eCe-SS-Wlj.title = "Your translation";
 ```
 
-Please also search this ID in xib file to find the actual UI component.
+You can also search this ID in the corresponding xib file to find the actual UI component.
 
