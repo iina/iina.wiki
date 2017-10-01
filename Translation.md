@@ -117,6 +117,8 @@ As IINA is updated frequently, please better stay connected and update your tran
 
 When IINA needs new translation from you, I (@lhc70000) will mention you in github or the _Slack group_. If I can't receive your response in several days, IINA will release a next version with missing translations 😰. Please check the [[Translation Status]] page for progresses, and feel free to update obsolete translations.
 
+Before starting work, please make sure your branch is up-to-date with the `develop` branch.
+
 #### 1. Check for newly added keys
 
 Sadly, Xcode is unable to update an existing `strings` file, so you must update the file manually. For big changes, please consider recreating the translation file or using other tools.
