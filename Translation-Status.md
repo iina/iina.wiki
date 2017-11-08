@@ -16,3 +16,4 @@
 |Spanish|v0.0.12|@Aikyuichi||
 |Turkish|v0.0.10<sup>-</sup>|@eminhaqi|Yes|
 |Ukrainian|v0.0.12|@sevenfourk||
+|Slovak|v0.0.12|@Marvin99com||
