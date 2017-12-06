@@ -6,6 +6,7 @@ SVP needs mpv with VapourSynth support, which in turn requires python3. However 
 
 1. Install CLT.
 2. Install Homebrew.
+3. Install `luajit` via homebrew.
 3. Install mpv via homebrew with options `--with-uchardet --with-libbluray --with-vapoursynth`.
 4. Remove `libmpv*.dylib` in `IINA.app/Frameworks`.
 5. (Recommendation from SVP dev) In SVP settings, change `main`-`setup`-`mpv` to `/tmp/mpvsocket;/tmp/iinasocket`.
@@ -32,6 +33,11 @@ Install homebrew by running the following line in terminal and follow the instru
 
 During the install, you will be asked for the password of current user. Authenticate to continue. _Note that there are no `*` being echoed when you type the password._
 
+Install luajit with the following command:
+```
+brew install luajit
+```
+
 Build and install mpv with the following command:
 
 ```
@@ -41,7 +47,7 @@ brew install mpv --with-uchardet --with-libbluray --with-vapoursynth
 Homebrew will automatically install any software needed. Wait for it to finish.  
 You would see a line like `🍺  /usr/local/Cellar/mpv/0.26.0: 27 files, 6.6MB, built in 4 minutes 54 seconds` if the installation is successful.
 
-To use the mpv we just built, we need to remove the one that comes with IINA. Right click IINA in finder and select "Show Package Contents":
+To use the mpv we just built, the easiest way is removing the one that comes with IINA. Right click IINA in finder and select "Show Package Contents":
 
 ![screen shot 2017-08-04 at 2 56 01](https://user-images.githubusercontent.com/861659/28937057-9a6a3090-78c4-11e7-939c-371344156420.png)
 
@@ -62,3 +68,4 @@ If everything has been done correctly, when playing videos you could see SVP's O
 
 ![screen shot 2017-08-04 at 2 04 17](https://user-images.githubusercontent.com/861659/28937071-a898c276-78c4-11e7-87fe-81303995a3b6.png)
 
+_NOTE: SVP settings changes comes from recommendations of SVP developers, but is not a must to make it working with IINA._
