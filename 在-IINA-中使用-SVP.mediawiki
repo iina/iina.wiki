@@ -6,6 +6,7 @@
 
 # 安装命令行开发者工具。
 # 安装 Homebrew。
+# 使用 Homebrew 安装 luajit。
 # 使用 Homebrew 安装 mpv，并带上以下参数：<code>--with-uchardet --with-libbluray --with-vapoursynth</code>。
 # 删除 <code>IINA.app/Frameworks</code> 下的 mpv 运行库（<code>libmpv*.dylib</code>）。
 # （SVP 开发者推荐配置）在 SVP 设置中，将 <code>main->setup->mpv</code> 的值改为 <code>/tmp/mpvsocket;/tmp/iinasocket</code>。
@@ -26,7 +27,11 @@
 
 以安装 Homebrew。安装过程中，需要输入当前用户的密码以完成权限设置等安装步骤。注意在输入密码时，终端中并不会回显星号，只要继续输入密码并回车即可。
 
-完成之后，执行以下命令编译并安装 mpv：
+完成之后，首先执行以下命令安装 luajit：
+
+<pre>brew install luajit</pre>
+
+之后执行以下命令编译并安装 mpv：
 
 <pre>brew install mpv --with-uchardet --with-libbluray --with-vapoursynth</pre>
 
@@ -53,3 +58,7 @@ Homebrew 会自动下载所有需要的软件完成编译和安装，请耐心�
 如果一切正常，再次播放视频时将会出现 SVP 的 OSD，代表 SVP 已经在正常工作。也可以在 SVP 控制面板的性能监视器中查看 SVP 的工作状态。在播放视频时，效果应该类似这样：
 
 [[https://user-images.githubusercontent.com/861659/28940903-32112172-78d1-11e7-9524-2d0c772ddaa2.png]]
+
+注：SVP 开发者推荐对 SVP 设置进行修改，但是不修改也可以正常使用。
+
+注：安装 luajit 是为了避免无法启用 youtube-dl 支持而导致 IINA 调用相关参数时报错。
