@@ -69,3 +69,5 @@ If everything has been done correctly, when playing videos you could see SVP's O
 ![screen shot 2017-08-04 at 2 04 17](https://user-images.githubusercontent.com/861659/28937071-a898c276-78c4-11e7-87fe-81303995a3b6.png)
 
 _NOTE: SVP settings changes comes from recommendations of SVP developers, but is not a must to make it working with IINA._
+
+_NOTE: `luajit` is needed to make youtube-dl working. IINA would not run correctly or fail to start without it._
