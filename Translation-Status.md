@@ -2,15 +2,15 @@
 
 |Language|Progress|Translator|Need help|
 |---|---|---|---|
-|English (base)|v0.0.12|@lhc70000||
-|Arabic|(WIP)|||
-|Simplified Chinese|v0.0.12|@lhc70000||
+|English (base)|v0.0.15|@lhc70000||
+|Simplified Chinese|v0.0.15|@lhc70000||
 |Traditional Chinese|v0.0.12|@LEOYoon-Tsaw||
-|French|v0.0.12|@Solaarmoon @superzazu @metacosm||
+|Danish|v0.0.15|@thkir||
+|French|v0.0.15|@Solaarmoon @superzazu @metacosm||
 |German|v0.0.12|@shilch, @shorshe||
-|Italian|v0.0.12|@cgand||
+|Italian|v0.0.15|@cgand||
 |Japanese|v0.0.12|@matsune||
-|Korean|v0.0.12|@darkbrow||
+|Korean|v0.0.15|@darkbrow||
 |Polish|v0.0.12|Patryk||
 |Russian|v0.0.12|@euf, @imKota||
 |Spanish|v0.0.12|@Aikyuichi||
