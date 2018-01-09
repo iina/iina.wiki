@@ -4,7 +4,7 @@
 - [Add Translations](#add-translations)
   - [1. Add a new localization](#1-add-a-new-localization)
   - [2. Translate files](#2-translate-files)
-  - [3. Check Your Translation Automatically (Advanced)](#3-check-your-translation-automatically-advanced)
+  - [3. Check Your Translation Automatically](#3-check-your-translation-automatically)
   - [4. Test your translations (Advanced)](#4-test-your-translations-advanced)
 - [Submit Your Work](#submit-your-work)
 - [Update Translations](#update-translations)
@@ -69,15 +69,17 @@ Then press `Finish` directly. Xcode will create a localized copy for each locali
 
 Please add your Email or github account name in your `Contribution.rtf` too.
 
-#### 3. Check your translation Automatically (Advanced)
+#### 3. Check your translation Automatically
 
-IINA includes a script to check whether you missed anything, or probably made any mistake. If you want to utilize it, please firstly [add your language in the script](https://github.com/lhc70000/iina/blob/develop/other/check_translation.swift#L45), and then under project **root folder**, run
+Starting from 1.0, [IINA Translation Utility](https://github.com/iina/iina-translation-utility) is the recommended way to check for errors or missing keys.
+
+> Before 0.0.15, IINA included a script to check whether you missed anything, or probably made any mistake. If you want to utilize it, please firstly [add your language in the script](https://github.com/lhc70000/iina/blob/develop/other/check_translation.swift#L45), and then under project **root folder**, run
 
 ```sh
 swift other/check_translation.swift
 ```
 
-You may submit the updated `check_translation.swift` together in your pull request.
+> You may submit the updated `check_translation.swift` together in your pull request.
 
 #### 4. Test your translations (Advanced)
 
@@ -121,9 +123,11 @@ Before starting work, please make sure your branch is up-to-date with the `devel
 
 #### 1. Check for newly added keys
 
-Sadly, Xcode is unable to update an existing `strings` file, so you must update the file manually. For big changes, please consider recreating the translation file or using other tools.
+Now the recommended way to update translations is [IINA Translation Utility](https://github.com/iina/iina-translation-utility).
 
-Usually, I'll provide you newly added keys, but you're recommended to [check missing keys](#3-check-your-translation-automatically-advanced) by yourself.
+> Sadly, Xcode is unable to update an existing `strings` file, so you must update the file manually. For big changes, please consider recreating the translation file or using other tools.
+
+> Usually, I'll provide you newly added keys, but you're recommended to [check missing keys](#3-check-your-translation-automatically-advanced) by yourself.
 
 #### 2. Translate added keys
 
@@ -133,4 +137,3 @@ eCe-SS-Wlj.title = "Your translation";
 ```
 
 You can also search this ID in the corresponding xib file to find the actual UI component.
-
