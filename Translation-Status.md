@@ -5,8 +5,8 @@
 |English (base)|v0.0.15|@lhc70000||
 |Simplified Chinese|v0.0.15|@lhc70000||
 |Traditional Chinese|v0.0.12|@LEOYoon-Tsaw||
-|Dutch|v0.0.12|@dionvl||
 |Danish|v0.0.15|@thkir||
+|Dutch|v0.0.12|@dionvl||
 |French|v0.0.15|@Solaarmoon @superzazu @metacosm||
 |German|v0.0.15|@shilch, @shorshe||
 |Italian|v0.0.15|@cgand||
