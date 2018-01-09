@@ -48,6 +48,12 @@ IINA (mpv) doesn't support downloading. Please use youtube-dl directly to downlo
 
 You can set custom options for youtube-dl in `Preference > Network > Youtube-dl`. The option will be passed directly to mpv's `ytdl-raw-options` option, so you should handle the [escaping of spaces and other characters](https://mpv.io/manual/stable/#escaping-spaces-and-other-special-characters) on your own.
 
-**Set proxy**
+### How to limit video quality
+
+If you want to limit quality of youtube videos (example: 720p, 480p, etc)
+you can [use this recipe](https://stackoverflow.com/questions/47978387/choose-youtube-videos-quality-in-iina/47978388#47978388)
+This is very useful if you don't want to stream full quality(for example: 4K video)
+
+### Set proxy
 
 It's possible to set proxy in youtube-dl custom option, however, it will only work **when getting the real video address**. The recommended solution is setting HTTP proxy in `Preference > Network > Network` instead, which works for both youtube-dl and normal playback (i.e. FFmpeg). The proxy value will be set to environment variable `http_proxy`, and of course, only http proxies are supported.
