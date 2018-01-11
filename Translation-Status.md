@@ -4,7 +4,7 @@
 |---|---|---|---|
 |English (base)|v0.0.15|@lhc70000||
 |Simplified Chinese|v0.0.15|@lhc70000||
-|Traditional Chinese|v0.0.12|@LEOYoon-Tsaw||
+|Traditional Chinese|v0.0.15|@LEOYoon-Tsaw||
 |Danish|v0.0.15|@thkir||
 |Dutch|v0.0.12|@dionvl||
 |French|v0.0.15|@Solaarmoon @superzazu @metacosm||
