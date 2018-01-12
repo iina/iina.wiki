@@ -10,7 +10,7 @@
 |French|v0.0.15|@Solaarmoon @superzazu @metacosm||
 |German|v0.0.15|@shilch, @shorshe||
 |Italian|v0.0.15|@cgand||
-|Japanese|v0.0.12|@matsune|Y|
+|Japanese|v0.0.12|@matsune||
 |Korean|v0.0.15|@darkbrow||
 |Polish|v0.0.12|Patryk|Y|
 |Russian|v0.0.15|@euf, @imKota||
