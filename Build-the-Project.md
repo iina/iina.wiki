@@ -27,7 +27,7 @@
    - **Clone the project (recommended)**: Click "Clone or Download" button, copy the link, and run `git clone` like:
 
      ```
-     git clone git@github.com:lhc70000/iina.git
+     git clone https://github.com/lhc70000/iina.git
      ```
 
      If you forked the project, please clone your forked project page.
