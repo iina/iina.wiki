@@ -1,6 +1,6 @@
 ## Prerequisites
 
-1. Make sure you have **Xcode** installed. If not, simply search and download from AppStore.
+1. Make sure you have **Xcode** installed. If not, simply search and download from AppStore. IINA will always update to the **latest** Swift version as soon as possible, so you must build it with the **latest** Xcode. Please note that this usually requires the latest macOS version, too.
 
 2. To clone the project, you need: 
 
