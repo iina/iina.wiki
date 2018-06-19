@@ -12,7 +12,7 @@
 |Italian|v0.0.15|@cgand||
 |Japanese|v0.0.15|@matsune||
 |Korean|v0.0.15|@darkbrow||
-|Polish|v0.0.12|Patryk|Y|
+|Polish|v0.0.12|@Greenek||
 |Russian|v0.0.15|@euf, @imKota||
 |Spanish|v0.0.12|@Aikyuichi||
 |Turkish|v0.0.15|@eminhaqi, @bugra1410||
