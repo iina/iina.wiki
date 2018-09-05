@@ -16,5 +16,5 @@
 |Russian|v0.0.15|@euf, @imKota||
 |Spanish|v0.0.12|@Aikyuichi||
 |Turkish|v0.0.15|@eminhaqi, @bugra1410||
-|Ukrainian|v0.0.12|@sevenfourk|Y|
+|Ukrainian|v0.0.12||Y|
 |Slovak|v0.0.15|@Marvin99com||
