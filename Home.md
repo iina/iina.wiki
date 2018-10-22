@@ -6,6 +6,8 @@ Other languages
 
 Welcome to the iina wiki!
 
+[[FAQ]]
+
 **Manual**
 - [[Feature List]]
 - [[Manage Key Bindings]]
