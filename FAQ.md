@@ -1,5 +1,9 @@
 ---
 
+[[简体中文|常见问题]]
+
+---
+
 - [Will there be a Windows/Linux/iOS version?](#will-there-be-a-windowslinuxios-version)
 - [Why the seeking time is not precise when pressing arrow keys?](#why-the-seeking-time-is-not-precise-when-pressing-arrow-keys)
 - [Is there a frame step function?](#is-there-a-frame-step-function)
