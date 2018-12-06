@@ -4,6 +4,7 @@
 - [IINA 中的 youtube-dl](#IINA-中的-youtube-dl)
   - [原理](#原理)
   - [如何使用 youtube-dl](#如何使用-youtube-dl)
+  - [为何会无法打开视频](#为何会无法打开视频)
   - [使用你自己的 youtube-dl](#使用你自己的-youtube-dl)
   - [能否下载视频？](#能否下载视频？)
 - [为 youtube-dl 设置参数](为-youtube-dl-设置参数)
@@ -24,15 +25,19 @@ youtube-dl 是一个命令行软件，可以下载 YouTube.com 和很多 [其他
 
 IINA 直接使用 mpv 自带的 [ytdl_hook.lua](https://github.com/mpv-player/mpv/blob/build/player/lua/ytdl_hook.lua) 脚本。此脚本会在视频加载时自动运行，在 `PATH` 中查找 youtube-dl 的可执行文件并尝试调用它。
 
-IINA 自带了 youtube-dl 的可执行文件，并随每次发布更新，所以你可以直接使用它；但由于 youtube-dl 更新频繁，有时 IINA 自带的版本会解析失败。如果你有能力，请参考 [使用你自己的 youtube-dl](#使用你自己的-youtube-dl) 一节。
-
 #### 如何使用 youtube-dl
 
 1. 在 `偏好设置 > 网络 > youtube-dl` 中启用 youtube-dl（默认启用）。
 2. 以任意方式打开 URL，如：
   - 菜单中的 `文件 > 打开 URL…`
-  - 将 URL 拖进 IINA 的窗口，或 Dock 图标<sup>0.0.10+</sup>。
-  - 使用浏览器插件：[Chrome](https://chrome.google.com/webstore/detail/open-in-iina/pdnojahnhpgmdhjdhgphgdcecehkbhfo), [Safari](https://github.com/lhc70000/iina/releases/download/v0.0.5/Open_In_IINA.safariextz)。相关问题：[[无法安装 Safari 插件]]。
+  - 将 URL 拖进 IINA 的窗口，或 Dock 图标<sup>0.0.10+</sup>
+  - 使用浏览器插件（从 `偏好设置 > 实用工具` 下载）
+
+#### 为何会无法打开视频
+
+IINA 自带了 youtube-dl 的可执行文件，并随每次发布更新，所以你可以直接使用它；但由于 youtube-dl 更新频繁，有时 IINA 自带的版本对于某些网站会解析失败，即提示「无法打开文件或流」。
+
+如果你有能力，请参考 [使用你自己的 youtube-dl](#使用你自己的-youtube-dl) 一节。
 
 #### 使用你自己的 youtube-dl
 
@@ -46,12 +51,14 @@ brew install youtube-dl
 which youtube-dl
 ```
 
-然后在偏好设置中的 `自定义 youtube-dl 路径` 中填上**含有 youtube-dl 的文件夹**。请不要在路径中包含 `youtube-dl`本身。如果你用 homebrew 的默认安装，你应该填入：
+然后在偏好设置中的 `自定义 youtube-dl 路径` 中填上**含有 youtube-dl 的文件夹**。请不要在路径中包含 `youtube-dl`本身。**如果你用 homebrew 的默认安装，你应该填入**：
 ```
 /usr/local/bin/
 ```
 
 IINA 仅仅会**在运行时将此路径加入`PATH`** 来使 mpv 的 `ytdl-hook` 搜索到可执行文件，并不会对此路径做任何检查。
+
+如果你发现使用自己的 youtube-dl 时任何视频都无法打开，可能你的 youtube-dl 安装出现了问题。由于运行时你填写的路径会在 `PATH` 首位，mpv 将优先使用 `/usr/local/bin`（如果你填写了标准 brew 安装路径）中的 python，所以请确认 homebrew 中装有一个可用的 python。
 
 #### 能否下载视频？
 
