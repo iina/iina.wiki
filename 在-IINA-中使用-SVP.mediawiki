@@ -7,7 +7,7 @@
 # 安装命令行开发者工具。
 # 安装 Homebrew。
 # 使用 Homebrew 安装 luajit。
-# 使用 Homebrew 安装 mpv，并带上以下参数：<code>--with-uchardet --with-libbluray --with-vapoursynth</code>。
+# 使用 Homebrew 安装 mpv（0.29 以上），并带上以下参数：<code>--with-uchardet --with-libbluray --with-vapoursynth</code>。
 # 删除 <code>IINA.app/Frameworks</code> 下的 mpv 运行库（<code>libmpv*.dylib</code>）。
 # （SVP 开发者推荐配置）在 SVP 设置中，将 <code>main->setup->mpv</code> 的值改为 <code>/tmp/mpvsocket;/tmp/iinasocket</code>。
 # 在 IINA 中添加 MPV 选项：<code>input-ipc-server=/tmp/iinasocket</code>。
@@ -37,6 +37,8 @@
 
 Homebrew 会自动下载所有需要的软件完成编译和安装，请耐心等待完成。如果速度过慢，请考虑科学上网等方式。<br>
 出现类似 <code>🍺  /usr/local/Cellar/mpv/0.26.0: 27 files, 6.6MB, built in 4 minutes 54 seconds</code> 即代表安装成功完成。
+
+<i>注：</i>请确认上述提示中的版本号大于等于 0.29.0，否则无法兼容新版 IINA。
 
 我们需要删除 IINA 自带的 libmpv 以使用刚刚编译好的版本。在 Finder 中右键点击 IINA，选择“显示包内容”：
 
