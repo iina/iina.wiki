@@ -18,3 +18,4 @@
 |Turkish|v0.0.15|@eminhaqi, @bugra1410||
 |Ukrainian|v1.0.1|@AthirnEleidan||
 |Slovak|v0.0.15|@Marvin99com||
+|Hindi|v1.0.1|@Sensehack||
