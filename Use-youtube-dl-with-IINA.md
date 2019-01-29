@@ -27,17 +27,19 @@ Youtube-dl updates very fast. IINA will try to include the latest version at eac
 brew install youtube-dl
 ```
 
-You can get youtube-dl's path by
+You can get youtube-dl's path by running
 ```
 which youtube-dl
 ```
 
 And then set `Custom youtube-dl path` to the path to youtube-dl executable in Preference. Please don't include `youtube-dl` itself in the path. For a typical homebrew installation, you should fill in:
 ```
-/usr/local/bin/
+/usr/local/bin
 ```
 
 IINA just **prepends this path to `PATH` at runtime** and will not do any check. Hence, it's theoretically possible to write other lua scripts which calls other executables in this path.
+
+For advanced users: please note that since `/usr/local/bin` (or whatever you set) takes priority, `youtube-dl` will now use the python interpreter installed by Homebrew (if any), which might be a different environment from what you have in your shell normally. If you encountered problem after setting this path, you can try reproduce the problem in the shell by prepending `/usr/local/bin/` to your `PATH` and run `youtube-dl`. In most cases, a reinstallation should resolve the problem.
 
 **Can I download the video?**
 
