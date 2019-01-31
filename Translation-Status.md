@@ -2,20 +2,20 @@
 
 |Language|Progress|Translator|Needs Update|
 |---|---|---|---|
-|English (base)|v0.0.15|@lhc70000||
-|Simplified Chinese|v0.0.15|@lhc70000||
-|Traditional Chinese|v0.0.15|@LEOYoon-Tsaw||
+|English (base)|v1.0.0|@lhc70000||
+|Simplified Chinese|v1.0.0|@lhc70000||
+|Traditional Chinese|v1.0.0|@LEOYoon-Tsaw||
 |Danish|v0.0.15|@thkir||
 |Dutch|v0.0.12|@dionvl||
-|French|v0.0.15|@Solaarmoon @superzazu @metacosm||
-|German|v0.0.15|@shilch, @shorshe||
-|Italian|v0.0.15|@cgand||
-|Japanese|v0.0.15|@matsune||
-|Korean|v0.0.15|@darkbrow||
+|French|v1.0.0|@Solaarmoon @superzazu @metacosm||
+|German|v1.0.0|@shilch, @shorshe||
+|Italian|v1.0.0|@cgand||
+|Japanese|v1.0.0|@matsune||
+|Korean|v1.0.0|@darkbrow||
 |Polish|v1.0.0 beta2|@Greenek||
-|Russian|v0.0.15|@euf, @imKota||
-|Spanish|v0.0.12|@Aikyuichi||
+|Russian|v1.0.0|@euf, @imKota||
+|Spanish|v1.0.0|@Aikyuichi||
 |Turkish|v0.0.15|@eminhaqi, @bugra1410||
-|Ukrainian|v1.0.1|@AthirnEleidan||
-|Slovak|v0.0.15|@Marvin99com||
-|Hindi|v1.0.1|@Sensehack||
+|Ukrainian|v1.0.0|@AthirnEleidan||
+|Slovak|v1.0.0|@Marvin99com||
+|Hindi|v1.0.0|@Sensehack||
