@@ -19,3 +19,4 @@
 |Ukrainian|v1.0.0|@AthirnEleidan||
 |Slovak|v1.0.0|@Marvin99com||
 |Hindi|v1.0.0|@Sensehack||
+|Czech|v1.0.2|@vojtakonarik||
