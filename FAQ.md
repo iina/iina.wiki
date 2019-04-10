@@ -13,9 +13,7 @@
 
 ## Will there be a Windows/Linux/iOS version?
 
-No.
-
-See #674, #714, #900.
+No. See [#674](https://github.com/iina/iina/issues/674), [#714](https://github.com/iina/iina/issues/714) and [#900](https://github.com/iina/iina/issues/900).
 
 ## Why the seeking time is not precise when pressing arrow keys?
 
