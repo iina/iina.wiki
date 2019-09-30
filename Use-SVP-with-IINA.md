@@ -1,3 +1,5 @@
+**_As Homebrew has removed all options for users, this document is no longer working. Please compile mpv manually while we figure this out._**
+
 ## Current status on SVP support
 
 SVP needs mpv with VapourSynth support, which in turn requires python3. However we haven't come up with a way to include a complete python runtime into IINA, so in order to use SVP, you would need to build mpv and use it instead of the one provided in application bundle.
