@@ -1,8 +1,12 @@
 <em><strong>Homebrew 将用户选择权夺走的行为导致此文档失效。请暂时手工编译 mpv 以使用 SVP。</strong></em>
 
+你可以尝试使用 [https://www.svp-team.com/wiki/SVP:Mac#Manual_installation SVP 提供的安装步骤] 安装 mpv。
+
+你也可以协助测试 [https://nightly.iina.io/static/IINA-SVP-test.app.tar.xz 打包好所有需求的测试版]（需 10.14 或以上，已签名）。注意此版本包含非正式版的依赖库，不适合日常使用。
+
 == IINA 对 SVP 的支持 ==
 
-在 mpv 中使用 SVP 需要在 mpv 中编译进 VapourSynth 支持，而 VapourSynth 需要 Python 3 作为运行库。然而，在应用中包含一整个 Python 运行库并不好办到，因此现在发布的 IINA 版本中均不包括 VapourSynth 以及 SVP 支持。目前要使用 SVP 的话，用户需要自行编译带 VapourSynth 支持的 mpv。
+在 mpv 中使用 SVP 需要在 mpv 中编译进 VapourSynth 支持，而 VapourSynth 需要 Python 3 作为运行库。<strike>然而，在应用中包含一整个 Python 运行库并不好办到，因此</strike>现在发布的 IINA 版本中均不包括 VapourSynth 以及 SVP 支持。目前要使用 SVP 的话，用户需要自行编译带 VapourSynth 支持的 mpv。
 
 == 简明教程（面向有一定基础的用户） ==
 
