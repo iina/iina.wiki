@@ -1,8 +1,15 @@
 **_As Homebrew has removed all options for users, this document is no longer working. Please compile mpv manually while we figure this out._**
 
+Please try following [the guides](https://www.svp-team.com/wiki/SVP:Mac) provided by SVP team to install mpv.
+
+You could also try [the test build](https://nightly.iina.io/static/IINA-SVP-test.app.tar.xz) (10.14+, signed) to see if it works. Note that this is an experimental build and contains pre-release libraries and should not be used in daily basis.
+
+---
+
+
 ## Current status on SVP support
 
-SVP needs mpv with VapourSynth support, which in turn requires python3. However we haven't come up with a way to include a complete python runtime into IINA, so in order to use SVP, you would need to build mpv and use it instead of the one provided in application bundle.
+SVP needs mpv with VapourSynth support, which in turn requires python3. ~However we haven't come up with a way to include a complete python runtime into IINA, so~ in order to use SVP, you would need to build mpv and use it instead of the one provided in application bundle.
 
 ## Short Instruction (for people who are familiar with those operations)
 
@@ -75,3 +82,5 @@ If everything has been done correctly, when playing videos you could see SVP's O
 _NOTE: SVP settings changes come from recommendations of SVP developers, but is not a must to make it working with IINA._
 
 _NOTE: `luajit` is needed to make youtube-dl working. IINA would not run correctly or fail to start without it._
+
+</div>
