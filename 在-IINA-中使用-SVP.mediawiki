@@ -14,7 +14,7 @@
 # 安装 Homebrew。
 # 使用 Homebrew 安装 luajit。
 # 使用 Homebrew 安装 mpv（0.29 以上），并带上以下参数：<code>--with-uchardet --with-libbluray --with-vapoursynth</code>。
-# 删除 <code>IINA.app/Frameworks</code> 下的 mpv 运行库（<code>libmpv*.dylib</code>）。
+# <strike>删除 <code>IINA.app/Frameworks</code> 下的 mpv 运行库（<code>libmpv*.dylib</code>）。</strike><br>由于  notarize 的原因直接删除 <code>libmpv*.dylib</code> 就导致 IINA 无法打开，需将 Homebrew 安装的 mpv 中 <code>libmpv*.dylib</code> 复制到 <code>IINA.app/Frameworks</code> 下，mpv 的路径可以通过 <code>brew ls mpv</code> 查看。
 # （SVP 开发者推荐配置）在 SVP 设置中，将 <code>main->setup->mpv</code> 的值改为 <code>/tmp/mpvsocket;/tmp/iinasocket</code>。
 # 在 IINA 中添加 MPV 选项：<code>input-ipc-server=/tmp/iinasocket</code>。
 
