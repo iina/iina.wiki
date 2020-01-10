@@ -1,4 +1,4 @@
-<em><strong>Homebrew 将用户选择权夺走的行为导致此文档失效。请暂时手工编译 mpv 以使用 SVP。</strong></em>
+<strike><em><strong>Homebrew 将用户选择权夺走的行为导致此文档失效。请暂时手工编译 mpv 以使用 SVP。</strong></em></strike>
 
 你可以尝试使用 [https://www.svp-team.com/wiki/SVP:Mac#Manual_installation SVP 提供的安装步骤] 安装 mpv。
 
@@ -6,7 +6,7 @@
 
 == IINA 对 SVP 的支持 ==
 
-在 mpv 中使用 SVP 需要在 mpv 中编译进 VapourSynth 支持，而 VapourSynth 需要 Python 3 作为运行库。<strike>然而，在应用中包含一整个 Python 运行库并不好办到，因此</strike>现在发布的 IINA 版本中均不包括 VapourSynth 以及 SVP 支持。目前要使用 SVP 的话，用户需要自行编译带 VapourSynth 支持的 mpv。
+在 mpv 中使用 SVP 需要在 mpv 中编译进 VapourSynth 支持，而 VapourSynth 需要 Python 3 作为运行库。<strike>然而，在应用中包含一整个 Python 运行库并不好办到，因此</strike>现在发布的 IINA 版本中均不包括 VapourSynth 以及 SVP 支持。<strike>目前要使用 SVP 的话，用户需要自行编译带 VapourSynth 支持的 mpv。</strike>现在从Homebrew安装的mpv（0.29 以上）已经自带 VapourSynth 的支持，直接安装即可
 
 == 简明教程（面向有一定基础的用户） ==
 
@@ -14,7 +14,7 @@
 # 安装 Homebrew。
 # 使用 Homebrew 安装 luajit。
 # 使用 Homebrew 安装 mpv（0.29 以上），并带上以下参数：<code>--with-uchardet --with-libbluray --with-vapoursynth</code>。
-# <strike>删除 <code>IINA.app/Frameworks</code> 下的 mpv 运行库（<code>libmpv*.dylib</code>）。</strike><br>由于  notarize 的原因直接删除 <code>libmpv*.dylib</code> 就导致 IINA 无法打开，需将 Homebrew 安装的 mpv 中 <code>libmpv*.dylib</code> 复制到 <code>IINA.app/Frameworks</code> 下，mpv 的路径可以通过 <code>brew ls mpv</code> 查看。
+# <strike>删除 <code>IINA.app/Frameworks</code> 下的 mpv 运行库（<code>libmpv*.dylib</code>）。</strike><br>由于  notarize 的原因直接删除 <code>libmpv*.dylib</code> 就导致 IINA 无法打开，需将 Homebrew 安装的 mpv 中 的<code>libmpv*.dylib</code> （包括libmpv*.dylib等文件的替身文件)拷贝到 <code>IINA.app/Frameworks</code> 下，已有的<code>libmpv.1.dylib</code>需要被mpv中的替换掉。mpv 的路径可以通过 <code>brew ls mpv</code> 查看。
 # （SVP 开发者推荐配置）在 SVP 设置中，将 <code>main->setup->mpv</code> 的值改为 <code>/tmp/mpvsocket;/tmp/iinasocket</code>。
 # 在 IINA 中添加 MPV 选项：<code>input-ipc-server=/tmp/iinasocket</code>。
 
@@ -27,11 +27,11 @@
 
 [[https://user-images.githubusercontent.com/861659/28937039-864eb400-78c4-11e7-84b7-f90bdbed77e7.png]]
 
-安装完成后，在终端中执行以下命令
+安装完成后，在终端中执行以下命令以安装 Homebrew。
 
 <pre>/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"</pre>
 
-以安装 Homebrew。安装过程中，需要输入当前用户的密码以完成权限设置等安装步骤。注意在输入密码时，终端中并不会回显星号，只要继续输入密码并回车即可。
+安装过程中，需要输入当前用户的密码以完成权限设置等安装步骤。注意在输入密码时，终端中并不会回显星号，只要继续输入密码并回车即可。
 
 完成之后，首先执行以下命令安装 luajit：
 
@@ -39,22 +39,18 @@
 
 之后执行以下命令编译并安装 mpv：
 
-<pre>brew install mpv --with-uchardet --with-libbluray --with-vapoursynth</pre>
+<pre>brew install mpv</pre> 现在已经自动支持Vapoursynth，不要通过'brew cask install mpv'进行安装
 
 Homebrew 会自动下载所有需要的软件完成编译和安装，请耐心等待完成。如果速度过慢，请考虑科学上网等方式。<br>
 出现类似 <code>🍺  /usr/local/Cellar/mpv/0.26.0: 27 files, 6.6MB, built in 4 minutes 54 seconds</code> 即代表安装成功完成。
 
 <i>注：</i>请确认上述提示中的版本号大于等于 0.29.0，否则无法兼容新版 IINA。
 
-我们需要删除 IINA 自带的 libmpv 以使用刚刚编译好的版本。在 Finder 中右键点击 IINA，选择“显示包内容”：
+在 Finder 中右键点击 IINA，选择“显示包内容”：
 
 [[https://user-images.githubusercontent.com/861659/28940885-1f746998-78d1-11e7-8e1d-513f77148fa6.png]]
 
-之后在 <code>Contents/Frameworks/</code> 文件夹下删除 <code>libmpv</code> 开头的三个文件：
-
-[[https://user-images.githubusercontent.com/861659/28940889-2592be38-78d1-11e7-837a-7f2fc000185b.png]]
-
-这样 IINA 即会默认使用系统中已安装的带 VapourSynth 支持的 libmpv。
+之后在 <code>Contents/Frameworks/</code> 
 
 我们需要添加额外 MPV 选项才能在 IINA 中使用 SVP。添加额外 MPV 选项的设置位于 IINA 偏好设置的“高级”标签中。<br>
 添加名为 <code>input-ipc-server</code> 的选项，并设置其值为 <code>/tmp/mpvsocket</code>。
