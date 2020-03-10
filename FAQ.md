@@ -33,6 +33,6 @@ Please note that exact seek can be slow when playing large files.
 
 ## Is there a frame step function?
 
-Yes, it's <kbd>Option</kbd>+<kbd>Cmd</kbd>+<kbd>Arrow keys</kbd> in the default key binding scheme.
+Yes, it's <kbd>Option</kbd>+<kbd>Arrow keys</kbd> in the default key binding scheme.
 
 Tip: Alternative menu items will be revealed for opened menus while holding the <kbd>Option</kbd> key.
