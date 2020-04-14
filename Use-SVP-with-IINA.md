@@ -1,10 +1,16 @@
-**_As Homebrew has removed all options for users, this document is no longer working. Please compile mpv manually while we figure this out._**
+## Update for IINA v1.0.6 or later
 
-Please try following [the guides](https://www.svp-team.com/wiki/SVP:Mac) provided by SVP team to install mpv.
+The main idea is to use your own mpv build rather than the one shipped with IINA. Please try following [the guides](https://www.svp-team.com/wiki/SVP:IINA) provided by the SVP team to install mpv. Note that starting from IINA 1.0.6, you should **replace or symlink** the `dylib` files rather than merely deleting them, as IINA won't search dylibs from the system default paths.
 
-You could also try [the test build](https://nightly.iina.io/static/IINA-SVP-test.app.tar.xz) (10.14+, signed) to see if it works. Note that this is an experimental build and contains pre-release libraries and should not be used in daily basis.
+**If you are using an older macOS version, such as 10.13**, please compile mpv with the `--disable-swift` option. Since homebrew has removed these flags, you must run `brew edit mpv` and change the formula manually as below:
+
+![image](https://user-images.githubusercontent.com/8478049/79249014-3910cb80-7eaf-11ea-9310-1fde57c578ad.png)
 
 ---
+
+(obselete contents)
+
+You could also try [the test build](https://nightly.iina.io/static/IINA-SVP-test.app.tar.xz) (10.14+, signed) to see if it works. Note that this is an experimental build and contains pre-release libraries and should not be used in daily basis.
 
 
 ## Current status on SVP support
