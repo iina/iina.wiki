@@ -9,13 +9,12 @@
 
 如有不解，请尝试按照SVP团队提供的[英文指南](https://www.svp-team.com/wiki/SVP:Mac#Manual_installation)安装mpv。
 
-### 以下为安装mpv指南的简要翻译：
+### 以下为安装mpv指南的简要指导：
 
 * 安装SVP 4 Mac DMG映像
 
     将“ SVP 4 Mac”图标移到“应用程序”中
 
-    ![](https://www.svp-team.com/wiki/File:Svp4-mac-dmg.png)
 
 * 安装自己的mpv
 
@@ -23,7 +22,7 @@
 
     _注意_：您不需要在每次SVP的更新上都运行此命令。
 
-* 从IINA 1.0.6开始，您应该替换或链接有关于mpv的dylib文件，而不是而不是仅仅删除它们，因为IINA不会从系统默认路径中搜索dylib。请参考简明教程步骤5
+* 从IINA 1.0.6开始，您应该替换或链接有关于mpv的dylib文件，而不是而不是仅仅删除它们，因为IINA不会从系统默认路径中搜索dylib。请参考下面简明教程步骤5及以后
 
 ### 如果需要更新SVP应用：
 
@@ -36,6 +35,8 @@
 
 `brew upgrade mpv
 `
+
+之后请参考下面简明教程步骤6及以后
 
 ### 如果需要卸载SVP应用：
 
@@ -94,7 +95,8 @@ hr-seek-framedrop —— no
 
 并手动更改公式，如下所示：
 
-![](https://www.svp-team.com/wiki/File:Mpv-disable-swift.png)
+![image](https://user-images.githubusercontent.com/8478049/79249014-3910cb80-7eaf-11ea-9310-1fde57c578ad.png)
+
 
 
 # **遗留教程未更新仅供参考**
