@@ -2,14 +2,15 @@
 
 **为了最大程度地减少安装问题，请考虑至少使用macOS 10.14.6！如有所需，请参阅下面有关10.13和更早版本的说明。**
 
-最好直接按照WIKI的[英文版本](https://github.com/iina/iina/wiki/Use-SVP-with-IINA)安装配置svp。
+最好直接按照SVP团队提供的[英文教程](https://www.svp-team.com/wiki/SVP:IINA)
 
-想要使用svp，注意是使用您自己的mpv版本而不是IINA附带的版本。
+或者按照本WIKI的[英文版本](https://github.com/iina/iina/wiki/Use-SVP-with-IINA)安装配置svp。
 
-
-如有不解，请尝试按照SVP团队提供的[英文指南](https://www.svp-team.com/wiki/SVP:Mac#Manual_installation)安装mpv。
+如有不解，请尝试按照SVP团队提供的[英文详细指南](https://www.svp-team.com/wiki/SVP:Mac#Manual_installation)安装mpv。
 
 ### 以下为安装mpv指南的简要指导：
+
+_注意_：想要使用svp，注意是使用您自己的mpv版本而不是IINA附带的版本。
 
 * 安装SVP 4 Mac DMG映像
 
