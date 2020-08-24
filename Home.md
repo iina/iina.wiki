@@ -11,7 +11,6 @@ Welcome to the iina wiki!
 **Manual**
 - [[Feature List]]
 - [[Manage Key Bindings]]
-- [[Playlist]]
 - [[Use youtube-dl with IINA]]
 - [[Download Online Subtitles]]
 - [[Use SVP with IINA]]
