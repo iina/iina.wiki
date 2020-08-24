@@ -18,7 +18,6 @@ Welcome to the iina wiki!
 
 **Documentation**
 - [[MPV Options and Properties]]
-- [[Key Bindings and input.conf]]
 - [[Audio and Video Filters]]
 
 **Contributing** 
