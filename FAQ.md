@@ -7,7 +7,7 @@
 - [Will there be a Windows/Linux/iOS version?](#will-there-be-a-windowslinuxios-version)
 - [Why is the seeking time not precise when pressing arrow keys?](#why-is-the-seeking-time-not-precise-when-pressing-arrow-keys)
 - [Is there a frame step function?](#is-there-a-frame-step-function)
-- [How to adjust speed?]()
+- [How to adjust speed?](#how-to-adjust-speed)
 
 ---
 
@@ -36,3 +36,7 @@ Please note that exact seek can be slow when playing large files.
 Yes, it's <kbd>Option</kbd>+<kbd>Arrow keys</kbd> in the default key binding scheme.
 
 Tip: Alternative menu items will be revealed for opened menus while holding the <kbd>Option</kbd> key.
+
+## How to adjust speed?
+
+<kbd>Command</kbd> + <kbd>Option</kbd> + <kbd>[</kbd> or <kbd>]</kbd>
