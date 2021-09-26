@@ -25,7 +25,7 @@ IINA will set them after loading user config (from v0.0.7), so having them in =m
 
 *** Window
 
-Almost all window related options are not working in 0.0.7, since IINA uses it's own window.
+Almost all window related options are not working in 0.0.7, since IINA uses its own window.
 
 *Works*
 
