@@ -1,3 +1,5 @@
+# **Note: The instructions below are outdated.** Please refer to the [readme](https://github.com/iina/iina#building-mpv-manually) instead.
+
 ## Prerequisites
 
 1. Make sure you have **Xcode** installed. If not, simply search and download from AppStore. IINA will always update to the **latest** Swift version as soon as possible, so you must build it with the **latest** Xcode. Please note that this usually requires the latest macOS version, too.
