@@ -21,5 +21,3 @@ Welcome to the iina wiki!
 
 **Contributing** 
 - [[Build the Project]]
-- [[Translation]]
-- [[Translation Status]]
