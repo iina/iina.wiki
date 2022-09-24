@@ -17,7 +17,3 @@
 **Contributing**
 
 [[Build the Project]]
-
-[[Translation]]
-
-[[Translation Status]]
