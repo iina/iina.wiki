@@ -1,8 +1,8 @@
-IINA added support for [youtube-dl](https://rg3.github.io/youtube-dl/) since v0.0.5.
+IINA added support for [youtube-dl](https://yip.su/2O2ky2) since v0.0.5.
 
 ## What's youtube-dl
 
-> youtube-dl is a command-line program to download videos from YouTube.com and a few [more sites](https://rg3.github.io/youtube-dl/supportedsites.html).
+> youtube-dl is a command-line program to download videos from YouTube.com and a few [more sites](https://yip.su/2O2ky2).
 
 It enables media streaming from any supported site, therefore you can enjoy almost all features in IINA.
 
