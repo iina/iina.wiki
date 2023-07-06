@@ -7,7 +7,7 @@ To start, just choose `Subtitles > Find Online Subtitles` or use IINA default sh
 |Source|Added in Version|
 |---|---|
 |shooter.cn|v0.0.2|
-|[opensubtitles.org](opensubtitles.org)|v0.0.6 build15|
+|[opensubtitles.org](https://www.opensubtitles.org)|v0.0.6 build15|
 
 You may choose subtitle source in `Preference > Subtitle > Other > Download subtitles from`.
 
