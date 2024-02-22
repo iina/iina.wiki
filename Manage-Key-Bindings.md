@@ -19,7 +19,7 @@ Synonyms: Keybindings
 
 IINA provides convenient GUI based on mpv's `input.conf` system. Please refer to [mpv's documentation](https://mpv.io/manual/stable/#command-interface) for detailed information.
 
-![UI](http://i.imgur.com/cQ9tEMk.png)
+![UI](https://i.imgur.com/TEFrjTF.png)
 
 ## Configurations
 
@@ -62,7 +62,7 @@ In the table, each row shows one key binding, with key and action formatted for 
 
 #### Using the GUI
 
-![Add key binding UI](http://i.imgur.com/Yzqyuxh.png)
+![Add key binding UI](https://i.imgur.com/zn1vr6c.png)
 
 The figure above shows a typical GUI for editing or creating a new key binding. 
 
