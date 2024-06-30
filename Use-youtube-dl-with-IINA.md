@@ -33,8 +33,14 @@ which youtube-dl
 ```
 
 And then set `Custom youtube-dl path` to the path to youtube-dl executable in Preference. Please don't include `youtube-dl` itself in the path. For a typical homebrew installation, you should fill in:
+
+on Intel:
 ```
 /usr/local/bin
+```
+on Apple Silicon (M1/M2/M3):
+```
+/opt/homebrew
 ```
 
 IINA just **prepends this path to `PATH` at runtime** and will not do any check. Hence, it's theoretically possible to write other lua scripts which calls other executables in this path.
