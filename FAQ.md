@@ -9,7 +9,7 @@
 - [Is there a frame step function?](#is-there-a-frame-step-function)
 - [How to adjust speed?](#how-to-adjust-speed)
 - [How to collect log files when reporting an issue?](#how-to-collect-log-files-when-reporting-an-issue)
-
+- [How to collect a process sample when reporting an issue?](#how-to-collect-a-process-sample-when-reporting-an-issue)
 ---
 
 ## Will there be a Windows/Linux/iOS version?
@@ -66,14 +66,14 @@ Once IINA has restarted, reproduce the problem. Then:
 - A new `Finder` window appears containing the logs for this session
 - **Quit IINA** to complete the log files
 
-The `Finder` window contains two files, `iina.log` and `mpv.log`. To attach the log files to this issue, drag-n-drop them from the `Finder` window to the `Logs` section of the issue being created. Include both the `iina.log` and the `mpv.log` files.
+The `Finder` window contains two files, `iina.log` and `mpv.log`. To attach the log files to the issue, drag-n-drop them from the `Finder` window to the `Logs` section of the issue being created. Include both the `iina.log` and the `mpv.log` files.
 
 **DO NOT FORGET** to disable logging once you have obtained log files for the problem. IINA does not restrict the size of log files or delete old logs. If you leave logging enabled the logs will continue to accumulate.
 
 ---
 
 The log files can also be accessed using [Terminal](https://support.apple.com/guide/terminal/welcome/mac). They can be found under the directory `~/Library/Logs/com.colliderli.iina`. With logging enabled IINA creates a new log directory each time it is started. If accessing the logs using `Terminal` be sure to obtain them from the latest log directory:
-```bash
+```text
 low-batt@gag ~$ cd ~/Library/Logs/com.colliderli.iina
 low-batt@gag com.colliderli.iina$ ls -la
 total 0
@@ -86,3 +86,36 @@ low-batt@gag 2024-10-11-16-14-47_VQOLs4$ ls
 iina.log	mpv.log
 low-batt@gag 2024-10-11-16-14-47_VQOLs4$ 
 ```
+
+## How to collect a process sample when reporting an issue?
+
+Certain types of coding errors can cause a computer application to stop responding to inputs. This type of failure is referred to as a [hang](https://en.wikipedia.org/wiki/Hang_(computing)). When this happens to an application macOS might display the [spinning beach ball of death](https://en.wikipedia.org/wiki/Spinning_pinwheel) as the cursor when positioned over the app. This type of problem can sometimes be hard to reproduce. A critical piece of evidence for diagnosing a hang is a process sample.
+
+If entering a GitHub issue to report an IINA hang it is desirable to include a process sample. Once IINA is hung, to generate a process sample first start [Terminal](https://support.apple.com/guide/terminal/welcome/mac). Move to your `Documents` directory. Then run this command:
+
+`sample -file sample.txt IINA` 
+
+**NOTE:** This will **overwrite** any existing `sample.txt` file in `Documents`.
+
+The `sample` command may take a while to run. Be patient. Wait for it to finish:
+```text
+low-batt@gag ~$ cd Documents/
+low-batt@gag Documents$ sample -file sample.txt IINA
+Sampling process 14321 for 10 seconds with 1 millisecond of run time between samples
+Sampling completed, processing symbols...
+Sample analysis of process 14321 written to file sample.txt
+low-batt@gag Documents$ 
+```
+
+To attach the process sample to the issue, open a `Finder` window, navigate to your `Documents` folder then drag-n-drop the `sample.txt` file to the GitHub issue you are creating.
+
+---
+
+It is also possible to use the [Activity Monitor](https://support.apple.com/guide/activity-monitor/welcome/mac) to collect a process sample . To do that instead of using `Terminal`, follow these instructions:
+- Open `Activity Monitor` in `/Applications/Utilities`. 
+- Find IINA in the list of processes displayed by the monitor
+- Click on IINA in the `Process Name` column to select that process
+- Then click on `Sample Process` under the `View` menu
+- A panel will appear titled `Sample of IINA`
+- Wait for the `Activity Monitor` to finish sampling IINA
+- When `Activity Monitor` finishes click on the `Save…` button and save the report to a file
