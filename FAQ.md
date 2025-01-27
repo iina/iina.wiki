@@ -9,6 +9,7 @@
 - [Is there a frame step function?](#is-there-a-frame-step-function)
 - [How to adjust speed?](#how-to-adjust-speed)
 - [How to collect log files when reporting an issue?](#how-to-collect-log-files-when-reporting-an-issue)
+- [How to collect a crash report when reporting an issue?](how-to-collect-a-crash-report-when-reporting-an-issue)
 - [How to collect a process sample when reporting an issue?](#how-to-collect-a-process-sample-when-reporting-an-issue)
 ---
 
@@ -86,6 +87,25 @@ low-batt@gag 2024-10-11-16-14-47_VQOLs4$ ls
 iina.log	mpv.log
 low-batt@gag 2024-10-11-16-14-47_VQOLs4$ 
 ```
+
+## How to collect a crash report when reporting an issue?
+
+If IINA crashes the app will disappear and macOS will display this alert:
+![crashed](https://github.com/user-attachments/assets/9740aaff-2bc5-4736-8964-1b772c6a99c6)
+
+When this happens open the macOS [Console](https://support.apple.com/guide/console/reports-cnsl664be99a/mac) application found in `/Applications/Utilities`. Then on the left side of the Console window click on `Crash Reports`. Look for an IINA crash with the date/time the failure occurred:
+![console](https://github.com/user-attachments/assets/9298ec7d-0065-436a-839d-9142ffd25874)
+
+Right click on the crash report to bring up the context menu and click on `Reveal in Finder`:
+![right-click](https://github.com/user-attachments/assets/334b0448-65ff-4637-9912-bf8465f16066)
+
+In the Finder window right click on the crash report file and click on `Compress`:
+![compress](https://github.com/user-attachments/assets/72ada1df-8623-41f1-824d-4ac74418da9f)
+
+This compresses the `ips` file into a `zip` file. This is required to be able to post the file to GitHub:
+![zip-file](https://github.com/user-attachments/assets/4bdc1f91-e4c5-4e0b-9ca7-5d12c3fe628f)
+
+If you are creating a new IINA issue on GitHub you can drag-n-drop the `zip` file to the `Crash Report or Process Sample` section of the issue before creating it. If the issue has already been created you can drag-n-drop the `zip` file to the `Add a comment` section and then click on the `Comment` button.
 
 ## How to collect a process sample when reporting an issue?
 
