@@ -11,6 +11,7 @@
 - [How to collect log files when reporting an issue?](#how-to-collect-log-files-when-reporting-an-issue)
 - [How to collect a crash report when reporting an issue?](#how-to-collect-a-crash-report-when-reporting-an-issue)
 - [How to collect a process sample when reporting an issue?](#how-to-collect-a-process-sample-when-reporting-an-issue)
+- [What is a release channel?](#what-is-a-release-channel)
 - [What is an IINA nightly build?](#what-is-an-iina-nightly-build)
 ---
 
@@ -140,6 +141,38 @@ It is also possible to use the [Activity Monitor](https://support.apple.com/guid
 - A panel will appear titled `Sample of IINA`
 - Wait for the `Activity Monitor` to finish sampling IINA
 - When `Activity Monitor` finishes click on the `Save…` button and save the report to a file
+
+## What is a release channel?
+
+The IINA issue template requires you to report the "Release Channel".
+
+| Channel | Description |
+| --- | --- |
+| Release | An official IINA release downloaded from the [IINA](https://iina.io/) web site or installed using [brew](https://formulae.brew.sh/cask/iina). |
+| Beta | An official IINA [Beta](https://en.wikipedia.org/wiki/Software_release_life_cycle#Beta) pre-release. |
+| Nightly | An official IINA nightly build downloaded using the IINA [Nightly builds](https://iina.io/nightly/) page. See: [What is an IINA nightly build?](#what-is-an-iina-nightly-build) |
+| Other | Normally you should be reporting problem against the above official builds, but this could be your own build of IINA's [develop](https://github.com/iina/iina/commits/develop/) branch. By default that is a `Debug` build. |
+| Not Sure | Find to use this if you are unsure, but see below for how to tell what kind of release you have. |
+
+There are various ways you can identify what kind of IINA release you are running.
+
+The application icon reflects the release channel:
+
+| Release | Beta | Nightly | Debug |
+| --- | --- | --- | --- |
+| ![icon_128x128](https://github.com/user-attachments/assets/f8f6975c-6cd7-42d0-b02a-870dd1d05fab) | ![icon_128x128](https://github.com/user-attachments/assets/b4059a8a-5b38-4809-9855-c746559a915b) | ![icon_128x128](https://github.com/user-attachments/assets/4844f21a-f4a6-4994-afea-e900451033c6) | ![icon_128x128](https://github.com/user-attachments/assets/34ebc47b-8864-46cc-8705-022a0d90fb47) |
+
+If in IINA's settings on the `General` tab in the `Behavior` section the `At launch` setting is set to `Show welcome window` then when IINA starts up the welcome window will be displayed. If this is something other than the official release there will be an indication on the welcome window:
+
+![welcome](https://github.com/user-attachments/assets/08bef0d5-415b-4c4c-b3eb-817ed5dcce15)
+
+Clicking on `About IINA` under the `IINA` menu will display the about panel. If this is something other than the official release there will be an indication on the about panel:
+
+![about](https://github.com/user-attachments/assets/33b10868-b38c-415e-8e68-e5baf1e41540)
+
+Clicking on `Log Viewer` under the `Window` menu will display the `Log Viewer` window. As long as the log level is set to `Debug` or `Verbose` the first log message displayed will contain an indication in that log message:
+
+![log](https://github.com/user-attachments/assets/32ee83a4-e186-4fb7-ac0f-9aeebd01abb0)
 
 ## What is an IINA nightly build?
 
