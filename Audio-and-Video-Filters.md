@@ -17,6 +17,17 @@ To use that same audio filter in IINA, create a new audio filter with the name `
 
 <img alt="" width="720" src="https://user-images.githubusercontent.com/167585/78861025-935de800-79e8-11ea-8694-e7112076e580.png">
 
+**NOTE** to use one of the [FFmpeg Filters](https://ffmpeg.org/ffmpeg-filters.html) choose `Custom (FFmpeg)` instead of `Custom (mpv)`.
+
+The above example is old, but still valid as far as how to add a filter. The [scaletempo](https://mpv.io/manual/stable/#audio-filters-scaletempo[) filter is still available, _however_ the newer [scaletempo2](https://mpv.io/manual/stable/#audio-filters-scaletempo2[) filter is preferred:
+> **scaletempo2\[=option1:option2:...]**
+>
+>    Scales audio tempo without altering pitch. The algorithm is ported from chromium and uses the Waveform Similarity Overlap-and-add (WSOLA) method. It seems to achieves higher audio quality than scaletempo, and rubberband R2 engine, or `engine=faster`. 
+
+Also note that normally you will not need to add a `scaletempo2` audio filter because the mpv [audio-pitch-correction](https://mpv.io/manual/stable/#options-audio-pitch-correction) option defaults to `yes` and causes this filter to be automatically inserted:
+> **--audio-pitch-correction=<yes|no>**
+>
+> If this is enabled (default), playing with a speed different from normal automatically inserts the `scaletempo2` audio filter.
 
 ## Internal Filters
 
