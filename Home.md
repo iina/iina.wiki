@@ -21,3 +21,4 @@ Welcome to the iina wiki!
 
 **Contributing** 
 - [[Build the Project]]
+- [Developers technical reference](https://deepwiki.com/iina/iina) (architecture & component diagrams, function documentation)
