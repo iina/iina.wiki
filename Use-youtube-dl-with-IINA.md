@@ -1,8 +1,8 @@
-IINA added support for [youtube-dl](https://yip.su/2O2ky2) since v0.0.5.
+IINA added support for [youtube-dl](https://github.com/yt-dlp/yt-dlp) since v0.0.5.
 
 ## What's youtube-dl
 
-> youtube-dl is a command-line program to download videos from YouTube.com and a few [more sites](https://yip.su/2O2ky2).
+> youtube-dl is a command-line program to download videos from YouTube.com and a few [more sites](https://github.com/yt-dlp/yt-dlp).
 
 It enables media streaming from any supported site, therefore you can enjoy almost all features in IINA.
 
